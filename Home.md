@@ -14,6 +14,7 @@ There are five major components that make up a self-driving car:
 * Control: how a car control its functions. Consider this as any action that is required on a car, like handling the steering wheel, brake, accelerator and gear.
 
 ![image](https://user-images.githubusercontent.com/59175150/186892869-376317f9-4e65-4c60-afc6-8441fa89d86a.png)
+
 A typical self-driving car system
 
 ## 3. Practical challenges and scope of work
