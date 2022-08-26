@@ -28,7 +28,13 @@ Sully Chen auto-pilot dataset: A video collected over Approximately 45,568 image
 
 ## 5. Model
 Convolutional Neural Network (CNN) is used to map the raw pixels from a front-facing camera to the steering commands for a self-driving car. This powerful end-to-end approach means that with minimum training data from humans, the system learns to steer, with or without lane markings, on both local roads and highways. The model architecture is as below.
-![image](https://user-images.githubusercontent.com/59175150/186893205-b8cc7122-e0cb-43a2-aab4-22cf84b92773.png)
+![image](https://user-images.githubusercontent.com/59175150/186893406-21c4ae90-143c-4763-b07e-90f49e174f64.png)
+
+Convolutional Neural Network (CNN) is used to map the raw pixels from a front-facing camera to the steering commands for a self-driving car. This powerful end-to-end approach means that with minimum training data from humans, the system learns to steer, with or without lane markings, on both local roads and highways.
+![image](https://user-images.githubusercontent.com/59175150/186893443-5e8927e2-a0ff-4bb4-aeea-b77dab57ef74.png)
+
+The Loss plot - (End-to-end Learning model, Nvidia):
+![image](https://user-images.githubusercontent.com/59175150/186893494-3c4c8812-d0df-4e69-89e3-daa4e763e7f5.png)
 
 ## 6. Result
 The End-to-end learning model as proposed by Nvidia works pretty well in this set up giving a MSE of 0.0209 on the validation (video) clip. We were able to successfully demonstrate using a small simulator showing changes to the steering angle with the car movement.
